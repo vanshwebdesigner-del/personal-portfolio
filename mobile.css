@@ -1,0 +1,150 @@
+body{
+    width: 100%;
+}
+header img{
+        display: block;
+    }
+    header ul{
+        display: none;
+    }
+    header .cv{
+        display: none; 
+    }
+    .header-box{
+      height: 30vh;     
+}
+    .second{
+       line-height: 1.8;
+       }
+       .glow-cart{
+    display: grid;
+     grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.my-page{
+    flex-direction: column !important;
+     gap: 20px;
+}
+.details{
+    width: 95%;
+}
+.about-content{
+            flex-direction: column;
+        }
+.my-exp{
+    width: 100%;
+    gap: 5%;
+}
+.skills-card{
+    width: 85%;
+}
+.skills-card p{
+   justify-content: space-around;
+}
+.canva-design{
+    height: 100%;
+    width: 98%;
+    padding-bottom: 20px;
+}
+.plane img{
+    display: none;
+}
+
+
+
+
+
+    @media screen and (max-width: 965px){
+        .links{
+            display: none !important;
+        }
+        .cart{
+            flex-direction: column;
+        }
+        .main-details{
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4,1fr);
+        }
+      
+    }
+
+    @media screen and (max-width: 550px){
+        .main-head{
+            flex-direction: column;
+            gap: 35vh;
+        }
+        .main-details{
+            grid-template-columns: repeat(2, 1fr);
+            gap: 5%;
+        }
+        .about-content{
+            flex-direction: column;
+        }
+         .glow-cart{
+     grid-template-columns: repeat(1,1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.my-profile{
+    flex-direction: column;
+}
+.send{
+    width: 100%;
+}
+.location{
+    width: 100%;
+}
+.copy{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    line-height: 1px;
+}
+.main-design{
+    grid-template-columns: repeat(2,1fr);
+}
+
+.cart{
+    flex-direction: column;
+    align-items: center;
+}
+
+.cart1,.cart2{
+    width: 95%;
+    box-sizing: border-box;
+}
+
+.about-content{
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.about-text{
+    padding: 0 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.skills-card{
+    width: 100%;
+    box-sizing: border-box;
+}
+.grid{
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+section{
+    padding: 70px 5% 70px 5%;
+}
+    }
+
+
+
+
+    @media screen and (max-width: 400px){
+        .main-head{
+            gap: 44vh;
+        }
+        .header-box{
+      height: 50vh;
+        }
+    }
