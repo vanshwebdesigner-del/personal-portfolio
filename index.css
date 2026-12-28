@@ -553,65 +553,56 @@ section {
     border-radius: 18px;
     padding: 10px;
 }
-.my-exp{
-    display: flex;
-    width: 70%;
-    position: relative;
-    bottom: 25px;
-    gap: 25px;
-}
-.time{
+.my-exp {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    gap: 20px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.journey-item {
+    display: grid;
+    grid-template-columns: 20px 65px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+}
+
+.journey-dot {
+    width: 10px;
     height: 10px;
+    background: #087cff;
+    border-radius: 50%;
+    margin: 12px 0 0 3px;
 }
-.time span:first-child{
-    background: linear-gradient(90deg,#2E6DFF,#9747FF);
-    padding: 10px;
-    border: 2px solid transparent;
-    border-image:linear-gradient(to right,#2E6DFF,#9747FF)1;
-    transition: all 0.3s ease;
-    margin-top: 18px;
-}
-.time span:first-child:hover{
-    background: linear-gradient(90deg,#2e6dff4b,#9747ff44);
-}
-.time span:nth-child(2){
-    border: 1px solid rgba(255, 255, 255, 0.144);
-    background-color: rgba(255, 255, 255, 0.089);
+
+.journey-year {
     padding: 10px;
     border-radius: 12px;
+    background: #202938;
+    border: 1px solid #3b4657;
+    text-align: center;
+    font-size: 14px;
 }
-.time span:nth-child(3){
-    border: 1px solid rgba(255, 255, 255, 0.144);
-    background-color: rgba(255, 255, 255, 0.089);
-    padding: 10px;
-    border-radius: 12px;
+
+.journey-info p {
+    margin: 0 0 8px;
+    line-height: 1.4;
 }
-.detail-page .div-detail p:first-child{
+
+.journey-info p:first-child {
     font-weight: bold;
 }
-.detail-page .div-detail p:nth-child(2){
-    font-size: 12px;
-    
-}
-.detail-page .div-detail{
-    height: 55px;
-}
-.detail-page{
-    line-height: 10px;
-    margin-top: 10px;
-}
-.experience{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 40px;
-    margin-left: 30px;
-}
-.experience span:first-child{
-    margin-top: 20px;
+
+@media screen and (max-width: 550px) {
+    .journey-item {
+        grid-template-columns: 15px 55px minmax(0, 1fr);
+        gap: 8px;
+    }
+
+    .journey-info {
+        font-size: 13px;
+    }
 }
 .my-page{
     margin-top: 20px;
