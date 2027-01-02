@@ -503,10 +503,6 @@ section {
         min-height: 280px;
     }
 
-    .main-details {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-
     .cart {
         flex-direction: row;
         align-items: stretch;

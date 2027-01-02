@@ -61,10 +61,6 @@ header img{
         .cart{
             flex-direction: column;
         }
-        .main-details{
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(4,1fr);
-        }
       
     }
 
